@@ -1,0 +1,5 @@
+*.mp3
+*.wav
+samples/
+lines.json
+__pycache__/
